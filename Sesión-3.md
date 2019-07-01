@@ -1,3 +1,5 @@
-`
-hola mundo
-`
+```javascript
+function hola(){
+  console.log("hola")
+}
+```
